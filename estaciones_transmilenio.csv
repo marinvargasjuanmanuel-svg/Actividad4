@@ -1,0 +1,7 @@
+estacion,pasajeros_manana,pasajeros_mediodia,pasajeros_tarde,pasajeros_noche,num_rutas,transbordos_dia,distancia_centro
+A,1200,800,1500,400,5,300,2.5
+B,800,600,900,300,3,150,8.0
+C,1500,1200,1800,600,6,400,1.0
+D,1100,900,1300,500,4,250,3.5
+E,900,700,1000,350,3,180,6.0
+F,600,400,700,200,2,100,10.0
